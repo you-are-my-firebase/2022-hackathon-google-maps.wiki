@@ -1,5 +1,3 @@
-# Hackathon, Google Maps
-
 Use at least two Google Maps Platform APIs within at least one of the following categories:
 
 ## Categories
